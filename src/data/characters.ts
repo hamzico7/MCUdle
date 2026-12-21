@@ -6,8 +6,8 @@ import type { Character } from "../types";
   - Marvel Studios movies + Disney+ shows only.
   - Netflix/Fox/Sony characters are only in here if they showed up in a Marvel Studios
     project, and their debutPhase is that Marvel Studios debut (e.g. Daredevil -> No Way Home).
-  - status = state as of November 2026 (after Spider-Man: Brand New Day, Daredevil: Born Again S2,
-    Wonder Man, VisionQuest (all 8 episodes); before Avengers: Doomsday). Kept up to date by the weekly
+  - status = state as of December 2026 (after Spider-Man: Brand New Day, Daredevil: Born Again S2,
+    Wonder Man, VisionQuest (all 8 episodes), Avengers: Doomsday). Kept up to date by the weekly
     auto-update (see AUTO-UPDATE.md). Characters added later carry addedOn: "YYYY-MM-DD". Only Alive or Deceased: anyone not shown dying counts as Alive (e.g. the Eternals taken by Arishem).
   - Portraits: drop an image at public/portraits/<id>.jpg and it shows up automatically.
     Or set imageUrl to any full https:// link. No image = initials badge.
@@ -30,7 +30,7 @@ const entries: Entry[] = [
   // ── Avengers ─────────────────────────────────────────────────────────────
   { id: "iron-man", name: "Iron Man", alias: "Tony Stark", gender: "Male", species: ["Human"], status: "Deceased", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 1, debut: "Iron Man (2008)" },
   { id: "steve-rogers", name: "Steve Rogers", alias: "Captain America (original)", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Super Soldier"], affiliation: ["Avengers", "S.H.I.E.L.D."], debutPhase: 1, debut: "Captain America: The First Avenger (2011)" },
-  { id: "thor", name: "Thor", alias: "Thor Odinson", gender: "Male", species: ["Asgardian"], status: "Alive", powerType: ["Divine"], affiliation: ["Avengers", "Asgard"], debutPhase: 1, debut: "Thor (2011)" },
+  { id: "thor", name: "Thor", alias: "Thor Odinson", gender: "Male", species: ["Asgardian"], status: "Deceased", powerType: ["Divine"], affiliation: ["Avengers", "Asgard"], debutPhase: 1, debut: "Thor (2011)" },
   { id: "hulk", name: "Hulk", alias: "Bruce Banner", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Gamma"], affiliation: ["Avengers"], debutPhase: 1, debut: "The Incredible Hulk (2008)" },
   { id: "black-widow", name: "Black Widow", alias: "Natasha Romanoff", gender: "Female", species: ["Human"], status: "Deceased", powerType: ["Physical/Peak"], affiliation: ["Avengers", "S.H.I.E.L.D.", "Red Room"], debutPhase: 1, debut: "Iron Man 2 (2010)" },
   { id: "hawkeye", name: "Hawkeye", alias: "Clint Barton", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Physical/Peak"], affiliation: ["Avengers", "S.H.I.E.L.D."], debutPhase: 1, debut: "Thor (2011)" },
@@ -42,7 +42,7 @@ const entries: Entry[] = [
   { id: "friday", name: "F.R.I.D.A.Y.", gender: "Female", species: ["AI"], status: "Alive", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 2, debut: "Avengers: Age of Ultron (2015)", addedOn: "2026-10-26" },
   { id: "edith", name: "E.D.I.T.H.", gender: "Female", species: ["AI"], status: "Alive", powerType: ["Technology"], affiliation: ["Independent"], debutPhase: 3, debut: "Spider-Man: Far From Home (2019)", addedOn: "2026-10-26" },
   { id: "sam-wilson", name: "Sam Wilson", alias: "Captain America / Falcon", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 2, debut: "Captain America: The Winter Soldier (2014)" },
-  { id: "ant-man", name: "Ant-Man", alias: "Scott Lang", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 2, debut: "Ant-Man (2015)" },
+  { id: "ant-man", name: "Ant-Man", alias: "Scott Lang", gender: "Male", species: ["Human"], status: "Deceased", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 2, debut: "Ant-Man (2015)" },
   { id: "wasp", name: "Wasp", alias: "Hope van Dyne", gender: "Female", species: ["Human"], status: "Alive", powerType: ["Technology"], affiliation: ["Avengers"], debutPhase: 2, debut: "Ant-Man (2015)" },
   { id: "spider-man", name: "Spider-Man", alias: "Peter Parker", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Biological", "Technology"], affiliation: ["Avengers"], debutPhase: 3, debut: "Captain America: Civil War (2016)" },
   { id: "captain-marvel", name: "Captain Marvel", alias: "Carol Danvers", gender: "Female", species: ["Human", "Kree"], status: "Alive", powerType: ["Cosmic"], affiliation: ["Avengers", "Kree Empire"], debutPhase: 3, debut: "Captain Marvel (2019)" },
@@ -69,7 +69,7 @@ const entries: Entry[] = [
   { id: "corvus-glaive", name: "Corvus Glaive", gender: "Male", species: ["Alien"], status: "Deceased", powerType: ["Physical/Peak"], affiliation: ["Black Order"], debutPhase: 3, debut: "Avengers: Infinity War (2018)" },
 
   // ── Asgard & Thor ────────────────────────────────────────────────────────
-  { id: "loki", name: "Loki", alias: "Loki Laufeyson", gender: "Male", species: ["Frost Giant"], status: "Alive", powerType: ["Magic", "Divine"], affiliation: ["Asgard", "TVA"], debutPhase: 1, debut: "Thor (2011)" },
+  { id: "loki", name: "Loki", alias: "Loki Laufeyson", gender: "Male", species: ["Frost Giant"], status: "Deceased", powerType: ["Magic", "Divine"], affiliation: ["Asgard", "TVA"], debutPhase: 1, debut: "Thor (2011)" },
   { id: "odin", name: "Odin", gender: "Male", species: ["Asgardian"], status: "Deceased", powerType: ["Divine"], affiliation: ["Asgard"], debutPhase: 1, debut: "Thor (2011)" },
   { id: "frigga", name: "Frigga", gender: "Female", species: ["Asgardian"], status: "Deceased", powerType: ["Divine", "Magic"], affiliation: ["Asgard"], debutPhase: 1, debut: "Thor (2011)" },
   { id: "heimdall", name: "Heimdall", gender: "Male", species: ["Asgardian"], status: "Deceased", powerType: ["Divine"], affiliation: ["Asgard"], debutPhase: 1, debut: "Thor (2011)" },
@@ -218,10 +218,18 @@ const entries: Entry[] = [
   { id: "galactus", name: "Galactus", gender: "Male", species: ["Alien"], status: "Alive", powerType: ["Cosmic"], affiliation: ["Villain"], debutPhase: 6, debut: "The Fantastic Four: First Steps (2025)" },
   { id: "silver-surfer", name: "Silver Surfer", alias: "Shalla-Bal", gender: "Female", species: ["Alien"], status: "Alive", powerType: ["Cosmic"], affiliation: ["Villain"], debutPhase: 6, debut: "The Fantastic Four: First Steps (2025)" },
 
+  { id: "doctor-doom", name: "Doctor Doom", alias: "Victor von Doom", gender: "Male", species: ["Human"], status: "Alive", powerType: ["Magic", "Technology"], affiliation: ["Villain"], debutPhase: 6, debut: "The Fantastic Four: First Steps (2025)", addedOn: "2026-12-21" },
   // ── Multiverse ───────────────────────────────────────────────────────────
   { id: "deadpool", name: "Deadpool", alias: "Wade Wilson", gender: "Male", species: ["Mutant"], status: "Alive", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 5, debut: "Deadpool & Wolverine (2024)" },
   { id: "wolverine", name: "Wolverine", alias: "Logan", gender: "Male", species: ["Mutant"], status: "Alive", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 5, debut: "Deadpool & Wolverine (2024)" },
   { id: "cassandra-nova", name: "Cassandra Nova", gender: "Female", species: ["Mutant"], status: "Deceased", powerType: ["Biological"], affiliation: ["Villain"], debutPhase: 5, debut: "Deadpool & Wolverine (2024)" },
+  { id: "professor-x", name: "Professor X", alias: "Charles Xavier", gender: "Male", species: ["Mutant"], status: "Deceased", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 4, debut: "Doctor Strange in the Multiverse of Madness (2022)", addedOn: "2026-12-21" },
+  { id: "magneto", name: "Magneto", alias: "Erik Lehnsherr", gender: "Male", species: ["Mutant"], status: "Alive", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 6, debut: "Avengers: Doomsday (2026)", addedOn: "2026-12-21" },
+  { id: "cyclops", name: "Cyclops", alias: "Scott Summers", gender: "Male", species: ["Mutant"], status: "Deceased", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 6, debut: "Avengers: Doomsday (2026)", addedOn: "2026-12-21" },
+  { id: "beast", name: "Beast", alias: "Hank McCoy", gender: "Male", species: ["Mutant"], status: "Deceased", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 5, debut: "The Marvels (2023)", addedOn: "2026-12-21" },
+  { id: "nightcrawler", name: "Nightcrawler", alias: "Kurt Wagner", gender: "Male", species: ["Mutant"], status: "Deceased", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 6, debut: "Avengers: Doomsday (2026)", addedOn: "2026-12-21" },
+  { id: "mystique", name: "Mystique", alias: "Raven Darkhölme", gender: "Female", species: ["Mutant"], status: "Alive", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 6, debut: "Avengers: Doomsday (2026)", addedOn: "2026-12-21" },
+  { id: "gambit", name: "Gambit", alias: "Remy LeBeau", gender: "Male", species: ["Mutant"], status: "Alive", powerType: ["Biological"], affiliation: ["Independent"], debutPhase: 5, debut: "Deadpool & Wolverine (2024)", addedOn: "2026-12-21" },
 ];
 
 export const characters: Character[] = entries.map((e) => ({

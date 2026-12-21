@@ -650,5 +650,37 @@
  "edith": {
   "title": "E.D.I.T.H.",
   "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/3/3e/EDITH_Human_Avatar_Infobox.png/revision/latest?cb=20261020155843"
+ },
+ "doctor-doom": {
+  "title": "Doctor Doom",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/0/07/Doctor_Doom_Infobox.png/revision/latest?cb=20261121011738"
+ },
+ "professor-x": {
+  "title": "Professor X/Earth-10005",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Professor_X_-_Earth-10005_Infobox.png/revision/latest?cb=20261121013545"
+ },
+ "magneto": {
+  "title": "Magneto",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Magneto_Infobox.png/revision/latest?cb=20261212073305"
+ },
+ "cyclops": {
+  "title": "Cyclops/Earth-10005",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/98/Cyclops_-_Earth-10005_Infobox.png/revision/latest?cb=20261212071045"
+ },
+ "beast": {
+  "title": "Beast",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/86/Beast_Infobox.png/revision/latest?cb=20261205161823"
+ },
+ "nightcrawler": {
+  "title": "Nightcrawler",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/53/Nightcrawler_Infobox.jpeg/revision/latest?cb=20261212140650"
+ },
+ "mystique": {
+  "title": "Mystique",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f8/Mystique_Infobox.jpeg/revision/latest?cb=20261121012137"
+ },
+ "gambit": {
+  "title": "Gambit",
+  "url": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/Gambit_Infobox.png/revision/latest?cb=20261125120812"
  }
 }
