@@ -168,4 +168,12 @@ export const emojiClues: Record<string, readonly string[]> = {
   "deadpool": ["🦄", "🌯", "🗡️", "🎬", "🔴"],
   "wolverine": ["🍺", "🚬", "💛", "🦡", "🔪"],
   "cassandra-nova": ["🕳️", "👫", "👩‍🦲", "🖐️", "🧠"],
+  "doctor-doom": ["🏰", "🧙‍♂️", "🌐", "🟢", "🎭"],
+  "professor-x": ["🏫", "♟️", "👨‍🦲", "🦽", "🧠"],
+  "magneto": ["🪖", "♟️", "🔩", "🟣", "🧲"],
+  "cyclops": ["🛩️", "👔", "🔴", "🕶️", "👁️"],
+  "beast": ["📚", "🔬", "👓", "🔵", "🦍"],
+  "nightcrawler": ["🎪", "✝️", "🔵", "😈", "💨"],
+  "mystique": ["🟡", "👥", "💃", "🔵", "🦎"],
+  "gambit": ["⚜️", "🎩", "🦯", "💥", "🃏"],
 };
